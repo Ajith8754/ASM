@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASM Beauty Parlour</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- ✅ Navbar -->
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">ASM<span>Beauty</span></h2>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#estimator">Glam Estimator</a></li>
+        <li><a href="#transformations">Transformations</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#booking">Booking</a></li>
+      </ul>
+
+      <!-- Mobile Menu Icon -->
+      <div class="menu-icon" id="menuIcon">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ✅ Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>ASM Beauty Parlour</h1>
+      <p>Marriage • Engagement • Reception • Party Makeup Experts</p>
+      <a href="#booking" class="btn">Book Appointment</a>
+    </div>
+  </section>
+
+  <!-- ✅ Makeup Services -->
+  <section class="services" id="services">
+  <h2 class="section-title">Our Makeup Services</h2>
+
+  <div class="service-box">
+
+    <div class="service-card" data-service="bridal" data-title="Marriage Bridal Makeup" data-default="assert/m1.jpg">
+      <i class="fas fa-crown"></i>
+      <h3>Marriage Bridal Makeup</h3>
+      <p>Perfect wedding makeup with premium long-lasting glow.</p>
+      <span class="view-btn">View Gallery <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="service-card" data-service="engagement" data-title="Engagement Makeup" data-default="assert/m2.jpg">
+      <i class="fas fa-gem"></i>
+      <h3>Engagement Makeup</h3>
+      <p>Soft glam engagement look to make you shine beautifully.</p>
+      <span class="view-btn">View Gallery <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="service-card" data-service="reception" data-title="Reception Makeup" data-default="assert/m3.jpg">
+      <i class="fas fa-heart"></i>
+      <h3>Reception Makeup</h3>
+      <p>Elegant reception makeover with royal finishing touch.</p>
+      <span class="view-btn">View Gallery <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="service-card" data-service="party" data-title="Party Makeup" data-default="assert/m4.jpg">
+      <i class="fas fa-star"></i>
+      <h3>Party Makeup</h3>
+      <p>Trendy party makeup with bold, stylish modern looks.</p>
+      <span class="view-btn">View Gallery <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="service-card" data-service="hd" data-title="HD / Airbrush Makeup" data-default="assert/as1.webp">
+      <i class="fas fa-paint-brush"></i>
+      <h3>HD / Airbrush Makeup</h3>
+      <p>High-definition flawless makeup for photos & stage events.</p>
+      <span class="view-btn">View Gallery <i class="fas fa-arrow-right"></i></span>
+    </div>
+
+    <div class="service-card" data-service="saree" data-title="Saree Draping & Styling" data-default="assert/m2.jpg">
+      <i class="fas fa-user-check"></i>
+      <h3>Saree Draping & Styling</h3>
+      <p>Complete bridal saree draping with professional styling.</p>
+      <span class="view-btn">View Gallery <i class="fas fa-arrow-right"></i></span>
+    </div>
+  </div>
+  </section>
+
+  <!-- ✅ Glam Estimator Section -->
+  <section class="estimator" id="estimator">
+    <h2 class="section-title">Glam Estimator</h2>
+    <p style="text-align: center; margin-top: -30px; margin-bottom: 40px; color: #6b7280;">Choose your customized beauty package & check total time/cost details instantly!</p>
+
+    <div class="estimator-container">
+      <div class="estimator-grid">
+        <div class="estimator-card" data-price="15000" data-time="180" data-service="Marriage Bridal Makeup">
+          <input type="checkbox" id="est-bridal">
+          <label for="est-bridal">
+            <i class="fas fa-crown"></i>
+            <span class="est-name">Marriage Bridal Makeup</span>
+            <span class="est-details">₹15,000 • 3 hrs</span>
+          </label>
+        </div>
+
+        <div class="estimator-card" data-price="8000" data-time="120" data-service="Engagement Makeup">
+          <input type="checkbox" id="est-engagement">
+          <label for="est-engagement">
+            <i class="fas fa-gem"></i>
+            <span class="est-name">Engagement Makeup</span>
+            <span class="est-details">₹8,000 • 2 hrs</span>
+          </label>
+        </div>
+
+        <div class="estimator-card" data-price="10000" data-time="150" data-service="Reception Makeup">
+          <input type="checkbox" id="est-reception">
+          <label for="est-reception">
+            <i class="fas fa-heart"></i>
+            <span class="est-name">Reception Makeup</span>
+            <span class="est-details">₹10,000 • 2.5 hrs</span>
+          </label>
+        </div>
+
+        <div class="estimator-card" data-price="4000" data-time="90" data-service="Party Makeup">
+          <input type="checkbox" id="est-party">
+          <label for="est-party">
+            <i class="fas fa-star"></i>
+            <span class="est-name">Party Makeup</span>
+            <span class="est-details">₹4,000 • 1.5 hrs</span>
+          </label>
+        </div>
+
+        <div class="estimator-card" data-price="12000" data-time="150" data-service="HD / Airbrush Makeup">
+          <input type="checkbox" id="est-hd">
+          <label for="est-hd">
+            <i class="fas fa-paint-brush"></i>
+            <span class="est-name">HD / Airbrush Makeup</span>
+            <span class="est-details">₹12,000 • 2.5 hrs</span>
+          </label>
+        </div>
+
+        <div class="estimator-card" data-price="2000" data-time="45" data-service="Saree Draping & Styling">
+          <input type="checkbox" id="est-saree">
+          <label for="est-saree">
+            <i class="fas fa-user-check"></i>
+            <span class="est-name">Saree Draping & Styling</span>
+            <span class="est-details">₹2,000 • 45 mins</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="estimator-summary">
+        <h3>Estimated Package Details</h3>
+        <div class="summary-row">
+          <span>Selected Services:</span>
+          <span id="selectedCount">0</span>
+        </div>
+        <div class="summary-row">
+          <span>Estimated Duration:</span>
+          <span id="totalDuration">0 mins</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total Investment:</span>
+          <span id="totalCost">₹0</span>
+        </div>
+        <button class="btn" id="proceedToBookBtn" disabled>Proceed to Booking</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Transformations Section (Before/After Slider) -->
+  <section class="transformations" id="transformations">
+    <h2 class="section-title">Our Magic Transformations</h2>
+    <p style="text-align: center; margin-top: -30px; margin-bottom: 40px; color: #6b7280;">Drag the slider in the middle to witness the raw makeup transformation power!</p>
+
+    <div class="slider-wrapper">
+      <div class="before-after-container">
+        <!-- Before image (underneath) -->
+        <div class="img-before">
+          <img src="assert/m3.jpg" alt="Before Makeup">
+          <div class="label-badge label-before">Before</div>
+        </div>
+
+        <!-- After image (clipped) -->
+        <div class="img-after" id="afterImageContainer">
+          <img src="assert/m4.jpg" alt="After Makeup">
+          <div class="label-badge label-after">After</div>
+        </div>
+
+        <!-- Draggable vertical line -->
+        <div class="slider-line" id="sliderLine">
+          <div class="slider-handle">
+            <i class="fas fa-arrows-alt-h"></i>
+          </div>
+        </div>
+
+        <!-- Range input for drag interaction -->
+        <input type="range" min="0" max="100" value="50" class="slider-input" id="sliderInput" aria-label="Before-After Slider Range Selector">
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- ✅ Booking Section -->
+  <section class="booking" id="booking">
+    <h2 class="section-title">Book Your Appointment</h2>
+
+    <form class="booking-form" id="bookingForm">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <select required>
+        <option value="">Select Makeup Service</option>
+        <option>Marriage Bridal Makeup</option>
+        <option>Engagement Makeup</option>
+        <option>Reception Makeup</option>
+        <option>Party Makeup</option>
+        <option>HD / Airbrush Makeup</option>
+        <option>Saree Draping & Styling</option>
+      </select>
+
+      <input type="date" required>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+
+    </form>
+
+    <p id="successMsg"></p>
+  </section>
+
+  <!-- ✅ FAQ Section -->
+  <section class="faq" id="faq">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do you travel to wedding/engagement venues?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, we travel directly to wedding, engagement, reception, and event venues across the region. We ensure our team arrives early with all premium tools and lighting setups for a seamless, stress-free glam experience.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What cosmetics and makeup brands do you use?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>We use exclusively luxury, professional international cosmetic brands like MAC, Huda Beauty, Kryolan, Estée Lauder, Anastasia Beverly Hills, and NARS to guarantee a flawless, high-definition, and 16-hour long-lasting finish.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How early should I book my bridal makeup package?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>We recommend booking at least 3 to 6 months in advance for wedding dates, especially during peak bridal seasons. We confirm slots on a first-come, first-served basis with a small deposit.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do you offer a trial makeup session?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! We offer professional trial sessions upon request. Trials allow us to customize shades, adjust styling, and finalize your ideal wedding day look beforehand. Contact us after booking to schedule yours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Client Reviews Section -->
+  <section class="reviews" id="reviews">
+    <h2 class="section-title">Client Testimonials</h2>
+    <p style="text-align: center; margin-top: -30px; margin-bottom: 40px; color: #6b7280;">Real stories from our beautiful brides and clients who trusted us with their special day.</p>
+
+    <div class="reviews-container" id="reviewsContainer">
+      <!-- Dynamic reviews will be loaded here from script.js -->
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <button class="btn" id="writeReviewBtn">
+        <i class="fas fa-pen"></i> Write a Review
+      </button>
+    </div>
+  </section>
+
+  <!-- ✅ Write Review Modal -->
+  <div id="reviewModal" class="modal">
+    <div class="modal-content" style="max-width: 500px;">
+      <div class="modal-header">
+        <h2>Share Your Experience</h2>
+        <span class="close-btn" id="closeReviewModal">&times;</span>
+      </div>
+      <div class="modal-body">
+        <form id="reviewForm" class="booking-form" style="padding: 0; background: transparent; box-shadow: none; border: none;">
+          <input type="text" id="reviewName" placeholder="Your Name" required>
+          <input type="text" id="reviewService" placeholder="Service Taken (e.g., Bridal Makeup)" required>
+          
+          <div class="rating-input-container">
+            <span style="font-size: 15px; color: #4b5563; font-weight: 500;">Your Rating:</span>
+            <div class="star-rating-input" id="starRatingInput">
+              <i class="far fa-star" data-rating="1"></i>
+              <i class="far fa-star" data-rating="2"></i>
+              <i class="far fa-star" data-rating="3"></i>
+              <i class="far fa-star" data-rating="4"></i>
+              <i class="far fa-star" data-rating="5"></i>
+            </div>
+          </div>
+          
+          <textarea id="reviewText" placeholder="Write your feedback here..." rows="4" style="padding: 14px 18px; border-radius: 12px; border: 1px solid #d1d5db; outline: none; font-size: 15px; font-family: var(--font-sans); resize: none;" required></textarea>
+          
+          <button type="submit" class="btn" style="margin-top: 10px;">Submit Review</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ Gallery Modal -->
+  <div id="galleryModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Service Gallery</h2>
+        <span class="close-btn" id="closeModal">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-gallery-grid" id="modalGalleryGrid">
+          <!-- Gallery photos will be loaded here dynamically -->
+        </div>
+        <div class="modal-actions">
+          <button class="btn add-photo-btn" id="addPhotoBtn">
+            <i class="fas fa-plus"></i> Add Photo
+          </button>
+          <input type="file" id="photoInput" accept="image/*" style="display: none;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <p>© 2026 ASM Beauty Parlour | Designed Ajith T</p>
+  </footer>
+
+  <!-- ✅ Floating Social Sidebar -->
+  <div class="social-sidebar">
+    <a href="tel:+919876543210" class="social-item phone" aria-label="Phone Call">
+      <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://wa.me/919876543210" target="_blank" class="social-item whatsapp" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://instagram.com/asmbeautyparlour" target="_blank" class="social-item instagram" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://facebook.com/asmbeautyparlour" target="_blank" class="social-item facebook" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
